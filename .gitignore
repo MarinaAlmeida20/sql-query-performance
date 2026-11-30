@@ -1,0 +1,12 @@
+# Environment variables and secrets
+.env
+
+# Logs
+*.log
+
+# Database backups
+*.dump
+*.sql.gz
+
+# Operating system files
+.DS_Store
